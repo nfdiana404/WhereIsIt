@@ -9,8 +9,6 @@ public class Main {
         Scanner input = new Scanner(System.in);
         ArrayList<Item> inventory = new ArrayList<>();
 
-        String itemName = "";
-
         boolean running = true;
 
         while (running) {
